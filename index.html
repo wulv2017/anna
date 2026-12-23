@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anna. · 个人主页</title>
+<meta name="description" content="Anna2017 的个人主页，关于、技能与联系。">
+<style>
+  :root{
+    --ink:#22262e;
+    --muted:#8a909b;
+    --purple:#7c4dff;
+    --pink:#e040a0;
+    --line:#eef0f4;
+    --bg:#f7f8fa;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding:0 32px}
+  a{color:inherit;text-decoration:none}
+
+  /* 顶部导航 */
+  header{
+    background:var(--card);
+    border-bottom:1px solid var(--line);
+    position:sticky;top:0;z-index:10;
+  }
+  .nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+  .logo{font-size:24px;font-weight:900;letter-spacing:-.5px}
+  .logo .dot{color:var(--purple)}
+  .nav-links{display:flex;gap:36px;font-size:15px;color:var(--muted);font-weight:600}
+  .nav-links a:hover{color:var(--ink)}
+
+  /* 标题区 */
+  .head{padding:56px 0 28px}
+  h1{font-size:clamp(32px,5vw,44px);font-weight:900;margin:0;letter-spacing:.5px}
+  .bar{width:56px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--purple),var(--pink));margin-top:18px}
+
+  /* 卡片网格 */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding-bottom:64px}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:22px;
+    padding:32px;
+    box-shadow:0 6px 24px rgba(34,38,46,.04);
+    display:block;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(34,38,46,.10)}
+  .card .ico{font-size:38px;line-height:1;margin-bottom:22px}
+  .card h2{font-size:21px;font-weight:800;margin:0 0 12px}
+  .card p{font-size:15px;line-height:1.85;color:var(--muted);margin:0}
+  .card.link{cursor:pointer;border-color:#e3d9ff}
+  .card.link:hover{border-color:var(--purple)}
+  .go{
+    display:inline-flex;align-items:center;gap:6px;margin-top:18px;
+    font-size:13px;font-weight:800;color:var(--purple);
+    background:#f3eeff;padding:8px 14px;border-radius:999px;
+  }
+  .card.link:hover .go{background:var(--purple);color:#fff}
+
+  /* 关于 / 联系 */
+  section.info{padding-bottom:64px}
+  section.info h2{font-size:26px;font-weight:900;margin:0 0 18px}
+  .panel{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:28px 32px;line-height:1.9;color:var(--muted);font-size:15px;
+  }
+  .panel b{color:var(--ink)}
+  .panel a{color:var(--purple);font-weight:700}
+
+  footer{
+    border-top:1px solid var(--line);
+    background:var(--card);
+    padding:26px 0;text-align:center;font-size:13px;color:var(--muted);
+  }
+  footer a{color:var(--purple);font-weight:700}
+
+  @media(max-width:680px){
+    .wrap{padding:0 20px}
+    .nav-links{gap:20px;font-size:14px}
+    .grid{grid-template-columns:1fr;gap:16px}
+    .card{padding:26px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Anna<span class="dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#about">关于</a>
+      <a href="#skills">技能</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="head" id="skills">
+    <h1>我正在关注</h1>
+    <div class="bar"></div>
+  </div>
+
+  <div class="grid">
+    <a class="card link" href="https://wulv2017.github.io/anna-site/christmas-bible-quiz/index.html" target="_blank" rel="noopener">
+      <div class="ico">💻</div>
+      <h2>网页开发</h2>
+      <p>从零搭建页面，喜欢简洁清晰的设计和实现。</p>
+      <span class="go">🎄 玩一下：圣诞圣经知识问答 →</span>
+    </a>
+
+    <div class="card">
+      <div class="ico">🎨</div>
+      <h2>设计美感</h2>
+      <p>在意细节，追求舒服的视觉和顺畅的体验。</p>
+    </div>
+
+    <div class="card">
+      <div class="ico">🌱</div>
+      <h2>持续学习</h2>
+      <p>保持好奇，往前走，享受慢慢变好的过程。</p>
+    </div>
+  </div>
+
+  <section class="info" id="about">
+    <h2>关于我</h2>
+    <div class="panel">
+      你好，我是 <b>Anna2017</b> 👋 喜欢把脑子里的想法做成真的能打开、能玩的小网页，
+      也喜欢在细节里打磨好看的视觉。这个角落用来记录我做过的小作品和正在关注的事。
+    </div>
+  </section>
+
+  <section class="info" id="contact">
+    <h2>联系我</h2>
+    <div class="panel">
+      想聊聊网页、合作，或者只是来打个招呼？欢迎写信给我：<br>
+      📮 <a href="mailto:Anna20170124@163.com">Anna20170124@163.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Anna2017 · Anna20170124@163.com
+</footer>
+
+</body>
+</html>
