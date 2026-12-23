@@ -65,8 +65,13 @@
     display:inline-flex;align-items:center;gap:6px;margin-top:18px;
     font-size:13px;font-weight:800;color:var(--purple);
     background:#f3eeff;padding:8px 14px;border-radius:999px;
+    transition:background .18s,color .18s,transform .18s;
   }
-  .card.link:hover .go{background:var(--purple);color:#fff}
+  .go:hover{background:var(--purple);color:#fff;transform:translateX(3px)}
+  .go + .go{margin-top:10px}
+  .go.eden{color:#0f8a6a;background:#e8f8f2}
+  .go.eden:hover{background:#0f8a6a;color:#fff}
+  .entries{display:flex;flex-direction:column;align-items:flex-start}
 
   /* 关于 / 联系 */
   section.info{padding-bottom:64px}
@@ -113,12 +118,15 @@
   </div>
 
   <div class="grid">
-    <a class="card link" href="https://wulv2017.github.io/anna-site/christmas-bible-quiz/index.html" target="_blank" rel="noopener">
+    <div class="card link">
       <div class="ico">💻</div>
       <h2>网页开发</h2>
       <p>从零搭建页面，喜欢简洁清晰的设计和实现。</p>
-      <span class="go">🎄 玩一下：圣诞圣经知识问答 →</span>
-    </a>
+      <div class="entries">
+        <a class="go" href="https://wulv2017.github.io/anna-site/christmas-bible-quiz/index.html" target="_blank" rel="noopener">🎄 圣诞圣经知识问答 →</a>
+        <a class="go eden" href="https://wulv2017.github.io/anna-site/eden/" target="_blank" rel="noopener">✨ 伊甸园 · 星星小游戏 →</a>
+      </div>
+    </div>
 
     <div class="card">
       <div class="ico">🎨</div>
